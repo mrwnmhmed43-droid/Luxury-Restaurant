@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Luxury Restaurant</title>
+        <link rel="stylesheet" href="style.css">
+         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+
+<body>
+    
+     <nav class="navbar">
+
+    <h2 class="logo">Luxury Restaurant</h2>
+
+    <div class="menu-icon" id="menuIcon">
+    <i class="fa-solid fa-bars"></i>
+</div>
+
+    <ul class="nav-links">
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#menu">Menu</a></li>
+
+        <li><a href="#reservation">Reservation</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+        <li id="cartCounter">🛒 Cart (0)</li>
+
+    </ul>
+
+</nav>
+   
+
+    <section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1>Luxury Restaurant</h1>
+        <p>Experience the finest food with unforgettable taste.</p>
+        <button id="menuBtn">View Menu</button>
+    </div>
+    </section> 
+
+<section class="about" id="about">
+
+    <div class="about-text">
+
+        <h2>About Our Restaurant</h2>
+
+        <p>
+            Welcome to Luxury Restaurant, where every dish is crafted with passion and
+            the finest ingredients. We offer a unique dining experience with elegant
+            atmosphere and unforgettable flavors.
+        </p>
+
+        <button id="aboutBtn">Learn More</button>
+
+    </div>
+
+    <div class="about-image">
+
+        <img src="images/about.jpg" alt="Restaurant">
+
+    </div>
+
+</section>
+
+
+<section class="featured">
+
+    <h2>Featured Dishes</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img src="images/steak.jpg" alt="Steak">
+
+            <h3>Grilled Steak</h3>
+
+            <p>Premium grilled beef with special sauce.</p>
+
+            <span>$25</span>
+
+        </div>
+
+        <div class="card">
+
+            <img src="images/pasta.jpg" alt="Pasta">
+
+            <h3>Italian Pasta</h3>
+
+            <p>Fresh pasta with creamy white sauce.</p>
+
+            <span>$18</span>
+
+        </div>
+
+        <div class="card">
+
+            <img src="images/burger.jpg" alt="Burger">
+
+            <h3>Luxury Burger</h3>
+
+            <p>Double beef burger with cheddar cheese.</p>
+
+            <span>$15</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="menu" id="menu">
+
+    <h2>Our Menu</h2>
+
+<div class="search-box">
+
+    <input type="text" id="searchInput" placeholder="Search for your favorite dish...">
+
+</div>
+
+<div class="menu-buttons">
+
+    <button data-category="All">All</button>
+
+    <button data-category="Steak">Steak</button>
+
+    <button data-category="Burger">Burger</button>
+
+    <button data-category="Pasta">Pasta</button>
+
+    <button data-category="Dessert">Dessert</button>
+
+    <button data-category="Drink">Drink</button>
+
+</div>
+
+    <div class="menu-container">
+
+    </div>
+
+</section>
+
+
+<section class="reservation" id="reservation">
+
+    <h2>Reserve Your Table</h2>
+
+    <form class="reservation-form">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <input type="date" required>
+
+        <button type="submit">Reserve Now</button>
+
+    </form>
+
+</section>
+
+
+
+<section class="gallery" id="gallery">
+
+    <h2>Our Gallery</h2>
+
+    <div class="gallery-container">
+
+        <img src="images/hero.jpg" alt="Restaurant">
+
+        <img src="images/steak.jpg" alt="Steak">
+
+        <img src="images/burger.jpg" alt="Burger">
+
+        <img src="images/pasta.jpg" alt="Pasta">
+
+        <img src="images/dessert.jpg" alt="Dessert">
+
+        <img src="images/drink.jpg" alt="Drink">
+
+    </div>
+
+</section>
+
+<section class="testimonials" id="testimonials">
+
+    <h2>What Our Customers Say</h2>
+
+    <div class="testimonial-card">
+
+        <p>
+            "The food was amazing, and the service was excellent. I will definitely come back!"
+        </p>
+
+        <h4>- John Smith</h4>
+
+    </div>
+
+    <div class="testimonial-card">
+
+        <p>
+            "One of the best restaurants I have ever visited. Everything was perfect."
+        </p>
+
+        <h4>- Sarah Johnson</h4>
+
+    </div>
+
+</section>
+
+
+    <h3>Luxury Restaurant</h3>
+
+    <p>© 2026 All Rights Reserved.</p>
+
+<footer id="contact">
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <span id="closeBtn">&times;</span>
+
+        <img id="modalImage" src="" alt="">
+
+        <h2 id="modalName"></h2>
+
+        <h3 id="modalPrice"></h3>
+
+    </div>
+
+</div>
+
+
+
+<div class="cart-modal" id="cartModal">
+
+    <div class="cart-content">
+
+        <span id="closeCart">&times;</span>
+
+        <h2>Your Cart</h2>
+
+        <div id="cartItems"></div>
+
+        <h3 id="totalPrice">Total: $0</h3>
+
+        <button id="clearCart">Clear Cart</button>
+        <button id="checkoutBtn">Checkout</button>
+
+    </div>
+
+</div>
+
+<div class="checkout-success" id="checkoutSuccess">
+
+    <div class="success-box">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <h2>Order Placed Successfully</h2>
+
+        <p>Thank you for choosing Luxury Restaurant ❤️</p>
+
+        <button id="continueBtn">Continue</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
